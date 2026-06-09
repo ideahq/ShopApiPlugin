@@ -4,7 +4,7 @@
     "description": "Shop API for Sylius E-Commerce.",
     "license": "MIT",
     "require": {
-        "php": "^7.3",
+        "php": "^7.3 || ^8.0",
 
         "sylius/sylius": "^1.7",
         "lexik/jwt-authentication-bundle": "^2.5",
